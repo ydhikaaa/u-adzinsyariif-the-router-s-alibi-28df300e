@@ -25,9 +25,9 @@ randomness, no network: every run writes the identical file.
 
 ## Badges
 
-![Competition](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)
-![Rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/ydhikaaa/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)
-![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/ydhikaaa/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)
+[![make.fun · u-adzinsyariif-the-router-s-alibi-28df300e](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/ydhikaaa/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/ydhikaaa/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
 ## License
 
